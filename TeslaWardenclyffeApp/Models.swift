@@ -106,7 +106,7 @@ extension InvolvementOption {
         ),
         InvolvementOption(
             name: "Capital Campaign",
-            summary: "Help fund major renovations, exhibits, and the future Tesla museum and visitor center.",
+            summary: "Help fund major renovations, exhibits, and the future Tesla museum in the restored lab.",
             url: URL(string: "https://teslasciencecenter.org/capital-campaign/")
         ),
         InvolvementOption(
@@ -237,11 +237,18 @@ extension HistoryEntry {
             order: 11
         ),
         HistoryEntry(
+            title: "Eugene Sayan Visitor Center Dedicated",
+            year: "July 2026",
+            category: .renovations,
+            summary: "The new visitor center, a 2,200-square-foot preview center for the campus, is dedicated alongside the Nikola Tesla Expo. The historic lab is still being restored.",
+            order: 12
+        ),
+        HistoryEntry(
             title: "Restoration and Renewal",
             year: "Today & Beyond",
             category: .renovations,
             summary: "Tesla Science Center works to restore the lab, build new facilities, and create a global science center inspired by Tesla’s bold ideas.",
-            order: 12
+            order: 13
         )
     ]
 }
