@@ -401,8 +401,8 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Tesla Wardenclyffe App";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_CFBundleDisplayName = Wardenclyffe;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
 				INFOPLIST_KEY_NSCameraUsageDescription = "This app uses the camera to show an AR view of Wardenclyffe Tower.";
 				INFOPLIST_KEY_NSLocationUsageDescription = "Used to determine whether you are near Wardenclyffe and unlock on-site experiences.";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Used to unlock on-site experiences at Wardenclyffe.";
@@ -454,8 +454,8 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Tesla Wardenclyffe App";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_CFBundleDisplayName = Wardenclyffe;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
 				INFOPLIST_KEY_NSCameraUsageDescription = "This app uses the camera to show an AR view of Wardenclyffe Tower.";
 				INFOPLIST_KEY_NSLocationUsageDescription = "Used to determine whether you are near Wardenclyffe and unlock on-site experiences.";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Used to unlock on-site experiences at Wardenclyffe.";
